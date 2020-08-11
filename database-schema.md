@@ -17,7 +17,7 @@
 |----------------------------|-----------|---------------------------|
 | `id`                       | integer   | not null, primary key     |
 | `name`                     | string    | not null, indexed, unique |
-| `host_id`                  | integer   | not null, indexed         |
+| `host_id`                  | integer   | not null, indexed, foreign key         |
 | `description`              | text      | not null                  |
 | `location`                 | string    | not null                  |
 | `type`                     | string    | not null                  |
@@ -41,14 +41,15 @@
 | `booking_acceptance`       | string    |                           |
 | `created_at`               | datetime  | not null                  |
 | `update_at`                | datetime  | not null                  |
+  * `host_id` references `users`
 
 ## `bookings`
 
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
-| `spot_id`        | integer   | not null, indexed     |
-| `booker_id`      | integer   | not null, indexed     |
+| `spot_id`        | integer   | not null, indexed, foreign key     |
+| `booker_id`      | integer   | not null, indexed, foreign key     |
 | `check_in_date`  | date      | not null              |
 | `check_out_date` | date      | not null              |
 | `total_nights`   | integer   | not null              |
@@ -56,6 +57,8 @@
 | `guests`         | integer   | not null              |
 | `created_at`     | datetime  | not null              |
 | `update_at`      | datetime  | not null              |
+  * `spot_id` references `spots`
+  * `booker_id` references `users`
 
 ## `reviews`
 
@@ -63,12 +66,14 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `title`      | string    | not null              |
-| `author_id`  | integer   | not null, indexed     |
+| `author_id`  | integer   | not null, indexed, foreign key     |
 | `body`       | text      | not null              |
-| `spot_id`    | integer   | not null, indexed     |
+| `spot_id`    | integer   | not null, indexed, foreign key     |
 | `helpfuls`   | integer   | not null              |
 | `created_at` | datetime  | not null              |
 | `update_at`  | datetime  | not null              |
+  * `author_id` references `users`
+  * `spot_id` references `spots`
 
 ## `helpfuls`
 
@@ -76,7 +81,9 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `pressed`    | boolean   | not null              |
-| `user_id`    | integer   | not null, indexed     |
-| `review_id`  | integer   | not null, indexed     |
+| `user_id`    | integer   | not null, indexed, foreign key     |
+| `review_id`  | integer   | not null, indexed, foreign key     |
 | `created_at` | datetime  | not null              |
 | `update_at`  | datetime  | not null              |
+  * `author_id` references `users`
+  * `review_id` references `reviews`
