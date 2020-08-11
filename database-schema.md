@@ -21,8 +21,8 @@
 | `description`              | text      | not null                  |
 | `location`                 | string    | not null                  |
 | `type`                     | string    | not null                  |
-| `price`                    | string    | not null                  |
-| `minimum_night`            | integer   | not null                  |
+| `price_per_night`                    | string    | not null                  |
+| `minimum_nights`            | integer   | not null                  |
 | `nearby_attractions`       | string    | not null                  |
 | `lodging_provided`         | string    |                           |
 | `campsite_area`            | string    |                           |
