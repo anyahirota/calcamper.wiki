@@ -21,8 +21,9 @@
 | `description`              | text      | not null                  |
 | `location`                 | string    | not null                  |
 | `type`                     | string    | not null                  |
-| `price_per_night`                    | string    | not null                  |
+| `price_per_night`                    | integer    | not null                  |
 | `minimum_nights`            | integer   | not null                  |
+| `maximum_occupancy`            | integer   | not null                  |
 | `nearby_attractions`       | string    | not null                  |
 | `lodging_provided`         | string    |                           |
 | `campsite_area`            | string    |                           |
@@ -34,11 +35,11 @@
 | `weather`                  | string    |                           |
 | `elevation`                | string    |                           |
 | `distance`                 | string    |                           |
-| `check_in_details`         | string    |                           |
-| `check_out_details`        | string    |                           |
-| `cancellation_policy`      | string    |                           |
-| `on_arrival`               | string    |                           |
-| `booking_acceptance`       | string    |                           |
+| `check_in_details`         | string    | not null                          |
+| `check_out_details`        | string    |  not null                         |
+| `cancellation_policy`      | string    |  not null                         |
+| `on_arrival`               | string    |  not null                         |
+| `booking_acceptance`       | string    |  not null                         |
 | `created_at`               | datetime  | not null                  |
 | `update_at`                | datetime  | not null                  |
   * `host_id` references `users`
