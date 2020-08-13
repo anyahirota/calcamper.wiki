@@ -1,1 +1,5 @@
-Welcome to the hipcamp-clone wiki!
+Welcome to the Hipcamp-clone wiki!
+
+# Hipcamp-clone Design Docs
+
+[Hipcamp-clone Live]()
