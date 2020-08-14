@@ -21,6 +21,7 @@
 | `host_id`                  | integer   | not null, indexed, foreign key         |
 | `description`              | text      | not null                  |
 | `location`                 | string    | not null                  |
+| `park`                 | string    | not null                  |
 | `type`                     | string    | not null                  |
 | `price_per_night`                    | integer    | not null                  |
 | `minimum_nights`            | integer   | not null                  |
