@@ -88,4 +88,5 @@
 | `update_at`  | datetime  | not null              |
   * `author_id` references `users`
   * `review_id` references `reviews`
+
 Note: `pressed` refers to whether a user has "pressed" the `helpfuls` button, deeming the review "helpful. 
