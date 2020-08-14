@@ -28,13 +28,45 @@
 | `minimum_nights`            | integer   | not null                  |
 | `maximum_occupancy`            | integer   | not null                  |
 | `nearby_attractions`       | string    | not null                  |
-| `lodging_provided`         | string    |                           |
-| `campsite_area`            | string    |                           |
-| `camping_vehicles_details` | string    |                           |
-| `essentials`               | string    | not null                  |
-| `amenities`                | string    | not null                  |
-| `activities`               | string    |                           |
-| `terrain`                  | string    |                           |
+| `bring_your_own_tents`         | boolean    | not null             |
+| `sites`         | integer    | not null             |
+| `guests_per_site`         | integer    | not null             |
+| `park_at_listing`         | boolean    | not null             |
+| `ada_access`         | boolean    | not null             |
+| `toilet_available`         | boolean    | not null             |
+| `campfires`         | boolean    | not null             |
+| `picnic_table_available`         | boolean    | not null             |
+| `potable_water`         | boolean    | not null             |
+| `kitchen`         | boolean    | not null             |
+| `showers`         | boolean    | not null             |
+| `wifi`         | boolean    | not null             |
+| `bins_available`         | boolean    | not null             |
+| `laundry`         | boolean    | not null             |
+| `electrical_hookup`         | boolean    | not null             |
+| `water_hookup`         | boolean    | not null             |
+| `generator_allowed`         | boolean    | not null             |
+| `sewage_hookup`         | boolean    | not null             |
+| `tv_hookup`         | boolean    | not null             |
+| `pull-in-site`         | boolean    | not null             |
+| `surface_type`         | string    |             |
+| `max_length`         | integer   |            |
+| `surface_levelness`         | string    |            |
+| `slideouts`         | boolean    | not null             |
+| `lodging_type`         | string    |            |
+| `biking`         | boolean    | not null             |
+| `hiking`         | boolean    | not null             |
+| `boating`         | boolean    | not null             |
+| `fishing`         | boolean    | not null             |
+| `paddling`         | boolean    | not null             |
+| `swimming`         | boolean    | not null             |
+| `snow_sports`         | boolean    | not null             |
+| `wildlife_watching`         | boolean    | not null             |
+| `climbing`         | boolean    | not null             |
+| `horseback_riding`         | boolean    | not null             |
+| `off-roading`         | boolean    | not null             |
+| `mountainous`         | boolean    | not null             |
+| `forest`         | boolean    | not null             |
+| `desert`         | boolean    | not null             |
 | `weather`                  | string    |                           |
 | `elevation`                | string    |                           |
 | `distance`                 | string    |                           |
