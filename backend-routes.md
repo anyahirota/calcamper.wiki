@@ -16,9 +16,9 @@
 * `PATCH /api/bookings/:id` -update a booking
 * `DELETE /api/bookings` -delete a booking
 ### `reviews`
-* `POST /api/spots/:spot_id/reviews` -create a review
-* `PATCH /api/spots/:spot_id/reviews/:id` -update a review
-* `DELETE /api/spots/:spot_id/reviews` -delete a review
+* `POST /api/spots/reviews` -create a review
+* `PATCH /api/spots/reviews/:id` -update a review
+* `DELETE /api/spots/reviews` -delete a review
 ### `helpfuls`
 * `POST /api/spots/:spot_id/reviews/:review_id/helpfuls` -add a helpful to a review
 * `DELETE /api/spots/:spot_id/reviews/:review_id/helpfuls` -delete the added helpful 
