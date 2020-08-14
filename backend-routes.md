@@ -12,9 +12,9 @@
 * `GET /api/spots` -returns index of all the spots or categories of spots
 * `GET /api/spots/:id` -return a spot
 ### `bookings` 
-* `POST /api/users/:user_id/bookings` -create a booking
-* `PATCH /api/users/:user_id/bookings/:id` -update a booking
-* `DELETE /api/users/:user_id/bookings` -delete a booking
+* `POST /api/bookings` -create a booking
+* `PATCH /api/bookings/:id` -update a booking
+* `DELETE /api/bookings` -delete a booking
 ### `reviews`
 * `POST /api/spots/:spot_id/reviews` -create a review
 * `PATCH /api/spots/:spot_id/reviews/:id` -update a review
