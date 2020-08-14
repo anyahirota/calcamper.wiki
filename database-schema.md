@@ -20,10 +20,11 @@
 | `name`                     | string    | not null, indexed, unique |
 | `host_id`                  | integer   | not null, indexed, foreign key         |
 | `description`              | text      | not null                  |
-| `location`                 | string    | not null                  |
+| `lat`                 | float    | not null                  |
+| `lng`                 | float    | not null                  |
 | `park`                 | string    | not null                  |
 | `type`                     | string    | not null                  |
-| `price_per_night`                    | integer    | not null                  |
+| `price_per_night`                    | float    | not null                  |
 | `minimum_nights`            | integer   | not null                  |
 | `maximum_occupancy`            | integer   | not null                  |
 | `nearby_attractions`       | string    | not null                  |
@@ -56,7 +57,7 @@
 | `check_in_date`  | date      | not null              |
 | `check_out_date` | date      | not null              |
 | `total_nights`   | integer   | not null              |
-| `total_price`    | integer   | not null              |
+| `total_price`    | float   | not null              |
 | `guests`         | integer   | not null              |
 | `created_at`     | datetime  | not null              |
 | `update_at`      | datetime  | not null              |
