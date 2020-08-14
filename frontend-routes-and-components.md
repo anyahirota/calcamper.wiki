@@ -9,29 +9,26 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `Navbar` and `Footer`.
 * `/`
   * `Splash`
-  * `SpotsCategoryComponent`
+  * `SpotsCategory`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/spots`
   * `SpotsIndex`
-  * `MapsComponent`
+  * `Maps`
 * `/spots/:id`
-  * `SpotComponent`
+  * `Spot`
   * `BookingForm`
   * `ReviewsForm`
   * `ReviewsIndex`
     * `ReviewsIndexItem`
-      * `HelpfulsComponent`
-  * `MapsComponent`
+      * `Helpfuls`
+  * `Maps`
 * `/bookings/new`
   * `BookingForm`
 * `/bookings/:bookingId/edit`
   * `BookingForm`
-* `users/:user_id/bookings`
+* `users/:userId/bookings`
   * `UserBookingsIndex`
     * `UserBookingsIndexItem`
-
-Note for Michelle: I am thinking that the search/ category features will be included in the `SpotsIndex`, but I am not sure how this will work. 
-
