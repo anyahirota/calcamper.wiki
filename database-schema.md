@@ -47,7 +47,7 @@
 | `generator_allowed`         | boolean    | not null             |
 | `sewage_hookup`         | boolean    | not null             |
 | `tv_hookup`         | boolean    | not null             |
-| `pull-in-site`         | boolean    | not null             |
+| `pull_in_site`         | boolean    | not null             |
 | `surface_type`         | string    |             |
 | `max_length`         | integer   |            |
 | `surface_levelness`         | string    |            |
