@@ -63,7 +63,7 @@
 | `wildlife_watching`         | boolean    | not null             |
 | `climbing`         | boolean    | not null             |
 | `horseback_riding`         | boolean    | not null             |
-| `off-roading`         | boolean    | not null             |
+| `off_roading`         | boolean    | not null             |
 | `mountainous`         | boolean    | not null             |
 | `forest`         | boolean    | not null             |
 | `desert`         | boolean    | not null             |
