@@ -23,7 +23,7 @@
 | `lat`                 | float    | not null                  |
 | `lng`                 | float    | not null                  |
 | `park`                 | string    | not null                  |
-| `type`                     | string    | not null                  |
+| `spot_type`                     | string    | not null                  |
 | `price_per_night`                    | float    | not null                  |
 | `minimum_nights`            | integer   | not null                  |
 | `maximum_occupancy`            | integer   | not null                  |
@@ -67,6 +67,7 @@
 | `mountainous`         | boolean    | not null             |
 | `forest`         | boolean    | not null             |
 | `desert`         | boolean    | not null             |
+| `coastal`         | boolean    | not null             |
 | `weather`                  | string    |                           |
 | `elevation`                | string    |                           |
 | `distance`                 | string    |                           |
