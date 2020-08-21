@@ -34,6 +34,7 @@
 | `park_at_listing`         | boolean    | not null             |
 | `ada_access`         | boolean    | not null             |
 | `toilet_available`         | boolean    | not null             |
+| `pets_allowed`         | boolean    | not null             |
 | `campfires`         | boolean    | not null             |
 | `picnic_table_available`         | boolean    | not null             |
 | `potable_water`         | boolean    | not null             |
