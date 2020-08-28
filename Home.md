@@ -1,8 +1,8 @@
-Welcome to the Hipcamp-clone wiki!
+Welcome to the CalCamper wiki!
 
-# Hipcamp-clone Design Docs
+# CalCamper Design Docs
 
-[Hipcamp-clone Live](https://calcamper.herokuapp.com)
+[CalCamper Live](https://calcamper.herokuapp.com)
 
 * [MVP List](https://github.com/anyahirota/hipcamp-clone/wiki/mvp-list)
 * [Database Schema](https://github.com/anyahirota/hipcamp-clone/wiki/database-schema)
